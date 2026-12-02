@@ -7,7 +7,6 @@ b43-fwcutter
 base
 bcachefs-tools
 bind
-broadcom-wl
 btrfs-progs
 clonezilla
 #cloud-init
@@ -40,7 +39,6 @@ iwd
 jfsutils
 lftp
 linux
-linux-atm
 linux-firmware
 linux-firmware-marvell
 livecd-sounds
